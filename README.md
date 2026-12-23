@@ -1,0 +1,20 @@
+### Yusif Baghiyev
+
+.NET backend developer in Baku. I build web systems, mobile and desktop apps, and websites for businesses.
+
+The systems I work on are in private repositories. Their screenshots and screen recordings are on [baghi.dev](https://baghi.dev/en/).
+
+| System | What it is | Built with |
+|---|---|---|
+| Talkbit | Messaging platform for companies (web, Android) | .NET 10, Web API, SignalR, PostgreSQL, Redis, React, Capacitor |
+| Inventar | IT equipment tracking | .NET 10, ASP.NET Core MVC, PostgreSQL, SignalR |
+| Fix.az | Ticket system for technical support | .NET 10, ASP.NET Core MVC, PostgreSQL, SignalR, Web Push |
+| Hesab-Kitab | Stock, sales and debt records for wholesale traders | .NET 10, Web API, PostgreSQL, Redis, React, TypeScript |
+
+Public code on this profile:
+
+- [agro-export-site](https://github.com/yusifbagiyev/agro-export-site): Caspian Harvest, a three-language sample company website
+- [Inventory-Management-Microservices](https://github.com/yusifbagiyev/Inventory-Management-Microservices): the earlier microservices version of Inventar
+- [inventory-system-desktop](https://github.com/yusifbagiyev/inventory-system-desktop): my first inventory app (Windows Forms, SQL Server)
+
+Contact: [baghi.dev](https://baghi.dev/en/#contact), [LinkedIn](https://www.linkedin.com/in/yusifbaghiyev/)

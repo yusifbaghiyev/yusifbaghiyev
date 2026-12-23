@@ -13,6 +13,7 @@ The systems I work on are in private repositories. Their screenshots and screen 
 
 Public code on this profile:
 
+- [working-hours-sla](https://github.com/yusifbagiyev/working-hours-sla): the part of Fix.az that counts ticket deadlines in working hours
 - [agro-export-site](https://github.com/yusifbagiyev/agro-export-site): Caspian Harvest, a three-language sample company website
 - [Inventory-Management-Microservices](https://github.com/yusifbagiyev/Inventory-Management-Microservices): the earlier microservices version of Inventar
 - [inventory-system-desktop](https://github.com/yusifbagiyev/inventory-system-desktop): my first inventory app (Windows Forms, SQL Server)
